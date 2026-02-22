@@ -1,0 +1,295 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-10-21 01:58+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: accounts/models.py:16
+msgid "Role"
+msgstr ""
+
+#: accounts/models.py:17
+msgid "Phone"
+msgstr ""
+
+#: accounts/models.py:20
+msgid "Profile"
+msgstr ""
+
+#: accounts/models.py:21
+msgid "Profiles"
+msgstr ""
+
+#: accounts/models.py:39
+msgid "Price (cents)"
+msgstr ""
+
+#: accounts/models.py:40
+msgid "Duration (days)"
+msgstr ""
+
+#: accounts/models.py:43
+msgid "Subscription Plan"
+msgstr ""
+
+#: accounts/models.py:44
+msgid "Subscription Plans"
+msgstr ""
+
+#: accounts/models.py:54
+msgid "Start date"
+msgstr ""
+
+#: accounts/models.py:55
+msgid "End date"
+msgstr ""
+
+#: accounts/models.py:56
+msgid "Is active"
+msgstr ""
+
+#: accounts/models.py:60 payments/models.py:28
+msgid "Subscription"
+msgstr ""
+
+#: accounts/models.py:61
+msgid "Subscriptions"
+msgstr ""
+
+#: flats/models.py:16
+msgid "City"
+msgstr ""
+
+#: flats/models.py:17
+msgid "Cities"
+msgstr ""
+
+#: flats/models.py:30
+msgid "District"
+msgstr ""
+
+#: flats/models.py:31
+msgid "Districts"
+msgstr ""
+
+#: flats/models.py:46
+msgid "Metro Station"
+msgstr ""
+
+#: flats/models.py:47
+msgid "Metro Stations"
+msgstr ""
+
+#: flats/models.py:56
+msgid "CSS class for icon, e.g. from Tabler"
+msgstr ""
+
+#: flats/models.py:60
+msgid "Amenity"
+msgstr ""
+
+#: flats/models.py:61
+msgid "Amenities"
+msgstr ""
+
+#: flats/models.py:73
+msgid "Tabler icon CSS class, e.g. 'ti ti-dumbbell'"
+msgstr ""
+
+#: flats/models.py:77
+msgid "Extra Feature"
+msgstr ""
+
+#: flats/models.py:78
+msgid "Extra Features"
+msgstr ""
+
+#: flats/models.py:93
+msgid "Tabler icon CSS class, e.g. 'ti ti-users'"
+msgstr ""
+
+#: flats/models.py:97
+msgid "Apartment category"
+msgstr ""
+
+#: flats/models.py:98
+msgid "Apartment categories"
+msgstr ""
+
+#: flats/models.py:203
+msgid "Total area, m²"
+msgstr ""
+
+#: flats/models.py:221
+msgid "Этаж из скольких"
+msgstr ""
+
+#: flats/models.py:225
+msgid "One or more views"
+msgstr ""
+
+#: flats/models.py:229
+msgid "Год сдачи дома"
+msgstr ""
+
+#: flats/models.py:248
+msgid "Apartment"
+msgstr ""
+
+#: flats/models.py:249
+msgid "Apartments"
+msgstr ""
+
+#: flats/models.py:354
+msgid "Apartment Image"
+msgstr ""
+
+#: flats/models.py:355
+msgid "Apartment Images"
+msgstr ""
+
+#: flats/models.py:368
+msgid "Favorite"
+msgstr ""
+
+#: flats/models.py:369
+msgid "Favorites"
+msgstr ""
+
+#: flats/multilingual.py:15
+msgid "Name (Uzbek)"
+msgstr ""
+
+#: flats/multilingual.py:16
+msgid "Name (Russian)"
+msgstr ""
+
+#: flats/multilingual.py:53
+msgid "Description (Uzbek)"
+msgstr ""
+
+#: flats/multilingual.py:54
+msgid "Description (Russian)"
+msgstr ""
+
+#: flats/multilingual.py:88
+msgid "Title (Uzbek)"
+msgstr ""
+
+#: flats/multilingual.py:89
+msgid "Title (Russian)"
+msgstr ""
+
+#: flats/multilingual.py:123
+msgid "Address (Uzbek)"
+msgstr ""
+
+#: flats/multilingual.py:124
+msgid "Address (Russian)"
+msgstr ""
+
+#: flats/serializers.py:168
+msgid "Send list of category slugs to set categories"
+msgstr ""
+
+#: flats/serializers.py:254
+#, python-format
+msgid "%(name)s - %(distance)s m - %(minutes)s minutes"
+msgstr ""
+
+#: flats/views.py:284
+msgid "Query parameter is required"
+msgstr "Query parameter is required"
+
+#: flats/views.py:285
+msgid "Please provide a search query"
+msgstr "Please provide a search query"
+
+#: flats/views.py:293
+msgid "AI processing failed"
+msgstr "AI processing failed"
+
+#: flats/views.py:294
+msgid "Failed to process search query"
+msgstr "Failed to process search query"
+
+#: flats/views.py:314
+msgid "AI processing failed. Please try again."
+msgstr "AI processing failed. Please try again."
+
+#: payments/models.py:25
+msgid "User"
+msgstr ""
+
+#: payments/models.py:27
+msgid "Plan"
+msgstr ""
+
+#: payments/models.py:30
+msgid "Provider"
+msgstr ""
+
+#: payments/models.py:31
+msgid "Amount (UZS)"
+msgstr ""
+
+#: payments/models.py:32
+msgid "Currency"
+msgstr ""
+
+#: payments/models.py:34
+msgid "Status"
+msgstr ""
+
+#: payments/models.py:35
+msgid "Merchant Transaction ID"
+msgstr ""
+
+#: payments/models.py:36
+msgid "Provider Transaction ID"
+msgstr ""
+
+#: payments/models.py:38
+msgid "Signature OK"
+msgstr ""
+
+#: payments/models.py:39
+msgid "Raw Request"
+msgstr ""
+
+#: payments/models.py:40
+msgid "Raw Response"
+msgstr ""
+
+#: payments/models.py:41
+msgid "Callback IP"
+msgstr ""
+
+#: payments/models.py:43
+msgid "Created at"
+msgstr ""
+
+#: payments/models.py:44
+msgid "Paid at"
+msgstr ""
+
+#: payments/models.py:48
+msgid "Payment"
+msgstr ""
+
+#: payments/models.py:49
+msgid "Payments"
+msgstr ""

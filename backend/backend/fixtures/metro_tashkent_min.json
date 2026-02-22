@@ -1,0 +1,5 @@
+[
+  {"model":"flats.city","pk":1,"fields":{"name":"Tashkent"}},
+  {"model":"flats.metrostation","pk":1,"fields":{"city":1,"name":"Amir Temur Hiyoboni","location":"POINT(69.2797 41.3111)"}},
+  {"model":"flats.metrostation","pk":2,"fields":{"city":1,"name":"Buyuk Ipak Yo'li","location":"POINT(69.3347 41.3384)"}}
+]

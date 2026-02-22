@@ -1,0 +1,42 @@
+# QulayJoy Environment Variables
+# Copy this file to .env and update the values
+
+# Database Configuration
+DB_NAME=qulayjoy
+DB_USER=qulayjoy_user
+DB_PASSWORD=your_secure_password_here
+
+# Django Configuration
+SECRET_KEY=your-secret-key-here-make-it-long-and-random
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1,0.0.0.0
+
+# Database URL (for Django)
+DATABASE_URL=postgresql://qulayjoy_user:your_secure_password_here@db:5432/qulayjoy
+
+# Redis Configuration
+REDIS_URL=redis://redis:6379/0
+
+# Email Configuration (optional)
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USE_TLS=True
+EMAIL_HOST_USER=your_email@gmail.com
+EMAIL_HOST_PASSWORD=your_app_password
+
+# Payment Gateway Configuration (optional)
+CLICK_MERCHANT_ID=your_click_merchant_id
+CLICK_MERCHANT_USER_ID=your_click_user_id
+CLICK_SERVICE_ID=your_click_service_id
+CLICK_SECRET_KEY=your_click_secret_key
+
+PAYME_MERCHANT_ID=your_payme_merchant_id
+PAYME_SECRET_KEY=your_payme_secret_key
+
+# File Upload Configuration
+MEDIA_ROOT=/app/media
+STATIC_ROOT=/app/static
+
+# Logging Configuration
+LOG_LEVEL=INFO
+
